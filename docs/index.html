@@ -186,6 +186,14 @@ img.profile {
   object-fit: cover;
 }
 
+.icon-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
 .icon-link img {
   width: 24px;
   height: 24px;
@@ -229,6 +237,18 @@ img.profile {
   .left-panel{ width: 100%; }
   .right-panel{ max-width: 100%; }
 }
+
+.lab-link {
+  margin-left: 4px;
+  font-size: 0.9rem;
+  line-height: 24px;
+  color: #2780e3;
+  text-decoration: underline;
+}
+
+.lab-link:hover {
+  color: #1a5bb8;
+}
 </style>
 <div class="page-wrapper">
 <div class="left-panel">
@@ -245,8 +265,8 @@ Always looking for new ideas, collaborators. Feel free to reach out me :)
 <p class="office-hours">
 📅 Office hours: Thu 2–4 pm (15-min slots) · <a href="https://bookings.cloud.microsoft/bookwithme/user/0e93b94845ed447999b079821133659f@illinois.edu?anonymous&amp;ismsaljsauthenabled&amp;ep=plink" target="_blank" rel="noopener noreferrer">Book a slot</a>
 </p>
-<p>
-<a class="icon-link" href="mailto:rw41@illinois.edu"> <img src="https://img.icons8.com/ios-filled/30/000000/filled-message.png" alt="Email"> </a> <a class="icon-link" href="https://www.linkedin.com/in/ruoqian-wu-a036a42b0/" target="_blank"> <img src="https://img.icons8.com/ios-filled/30/000000/linkedin.png" alt="LinkedIn"> </a> <a class="icon-link" href="https://scholar.google.com/citations?user=u-vsoJcAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"> <img src="images/google-scholar.svg" alt="Google Scholar"> </a>
+<p class="icon-row">
+<a class="icon-link" href="mailto:rw41@illinois.edu"> <img src="https://img.icons8.com/ios-filled/30/000000/filled-message.png" alt="Email"> </a> <a class="icon-link" href="https://www.linkedin.com/in/ruoqian-wu-a036a42b0/" target="_blank"> <img src="https://img.icons8.com/ios-filled/30/000000/linkedin.png" alt="LinkedIn"> </a> <a class="icon-link" href="https://scholar.google.com/citations?user=u-vsoJcAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"> <img src="images/google-scholar.svg" alt="Google Scholar"> </a> <a class="lab-link" href="https://sem.education.illinois.edu/" target="_blank" rel="noopener noreferrer">SEM METHODS LAB</a>
 </p>
 <div class="updates-box">
 <h4 class="anchored">
@@ -298,8 +318,6 @@ Developed and applied statistical methods for substantive behavioral research
 </ol>
 </div>
 </div>
-
-
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
