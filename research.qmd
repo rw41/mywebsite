@@ -63,4 +63,4 @@ EPSY 581 introduces core concepts in regression and statistical modeling, includ
 
 **Ad Hoc Reviewer**
 
-- *Educational and Psychological Measurement* (2026)
+- [*Educational and Psychological Measurement*](https://journals.sagepub.com/home/epm) (2026) (impact factor: 4.4)
