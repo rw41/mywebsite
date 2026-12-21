@@ -1,0 +1,32 @@
+name: Update research date
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  stamp-date:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the site
+        uses: actions/checkout@v4
+
+      - name: Stamp the current month
+        run: python3 scripts/update_research_date.py
+
+      - name: Commit the new date
+        run: |
+          if git diff --quiet; then
+            echo "Research date is already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research.qmd docs/research.html docs/search.json
+          git commit -m "Update the research page date."
+          git push
