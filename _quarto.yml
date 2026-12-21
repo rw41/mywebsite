@@ -8,7 +8,7 @@ website:
   title: "Ruoqian Wu"
   navbar:
     left:
-      - text: Research&Teaching
+      - text: Research&Teaching&Service
         href: research.qmd
       - text: Code & Tutorials
         href: experience.qmd
