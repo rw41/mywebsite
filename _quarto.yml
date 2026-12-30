@@ -3,6 +3,7 @@ project:
   output-dir: docs
   resources:
     - assets
+    - refer
 
 website:
   title: "Ruoqian Wu"
